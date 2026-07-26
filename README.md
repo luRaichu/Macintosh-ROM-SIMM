@@ -2,9 +2,9 @@
 
 Originally designed by Koolstar42 on the VCFED forums. I've made some small improvements.
 
-![Photo of assembled ROM SIMM](img/simminstalled.jpg)
+![Photo of assembled ROM SIMM](img/simmassembled.jpg)
 
-![Photo of ROM SIMM installed in Macintosh IIcx](img/simmassembled.jpg)
+![Photo of ROM SIMM installed in Macintosh IIcx](img/simminstalled.jpg)
 
 ## Facts
 Up to 4-megabit EEPROMs are supported, for a total of 2 megabytes addressable ROM.
